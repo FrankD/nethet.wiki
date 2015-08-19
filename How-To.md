@@ -20,6 +20,8 @@ to sync and commit your changes to svn. You may be prompted here for your SVN us
     git checkout master
     git merge devel
 
+to merge any changes from the svn back into the master branch.
+
 ### Installing the package from github
 
 Use the following commands in R:
