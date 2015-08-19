@@ -1,3 +1,25 @@
+### Use git-svn to update Bioconductor SVN repository
+
+
+    git checkout devel 
+
+to switch to the devel branch of the github mirror. (use release-X.X for release branches)
+
+    git svn rebase [--username name]
+
+to get the latest SVN changes.
+
+    git merge master --log 
+
+to merge your changes from the master branch.
+
+    git svn dcommit --add-author-from 
+
+to sync and commit your changes to svn. You may be prompted here for your SVN username and password.
+
+    git checkout master
+    git merge devel
+
 ### Installing the package from github
 
 Use the following commands in R:
