@@ -1,5 +1,8 @@
 ## Todo
 
+* Improve plotting functions of networks 
+* DiffNet: implement edge importance
+
 ## Structure Vignette
 
 * generate heterogeneous network data
